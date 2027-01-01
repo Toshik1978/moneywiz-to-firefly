@@ -11,8 +11,8 @@ dependencies = [
     "dataclasses-json==0.6.7",
     "firefly-iii-client==6.4.0.0",
     "python-dotenv==1.2.4",
-    "sqlalchemy==2.1.9",
-    "urllib3==2.8.0",
+    "sqlalchemy==2.1.10",
+    "urllib3==2.8.1",
 ]
 
 [project.scripts]
